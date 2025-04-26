@@ -1,6 +1,6 @@
 Privacy Policy for AI Hub
 
-Last updated: [Today’s Date]
+Last updated: [27/04/2025]
 
 AI Hub does not collect, store, or share any personal information from its users.
 We simply provide quick access links to external AI services (such as ChatGPT, Claude, DeepSeek, Google Gemini, and Perplexity AI).
